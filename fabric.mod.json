@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "paynotify",
+  "version": "${version}",
+  "name": "Pay Notify",
+  "description": "Plays a sound and shows a toast when you receive a payment.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.paynotify.PayNotify"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
